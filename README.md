@@ -28,11 +28,11 @@ with `python3 -m` from the directory that **contains** the `Hardware` folder:
 
 ```bash
 cd ~            
-python3 -m Hardware.Motor
-python3 -m Hardware.Servo
-python3 -m Hardware.BatteryMonitor
-python3 -m Hardware.LightTracking
-python3 -m Hardware.SystemInfo
+sudo python3 -m Hardware.Motor
+sudo python3 -m Hardware.Servo
+sudo python3 -m Hardware.BatteryMonitor
+sudo python3 -m Hardware.LightTracking
+sudo python3 -m Hardware.SystemInfo
 ```
 
 Importing a component does not require its hardware library until you actually
@@ -49,7 +49,7 @@ machine, not of the code. They are measured once with a keyboard tool and then
 reused on every boot. Put the robot on blocks and run:
 
 ```bash
-python3 -m Motion.calibrate
+sudo python3 -m Motion.calibrate
 ```
 
 Pressing `s` reports what was written for the channel on screen, then the file
